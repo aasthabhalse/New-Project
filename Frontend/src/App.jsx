@@ -8,7 +8,6 @@ import CardTab from "./components/cardTab";
 import InstituteReg from "./components/instituteReg";
 import Footer from "./components/footer";
 
-import "./App.css";
 
 
 function App() {
